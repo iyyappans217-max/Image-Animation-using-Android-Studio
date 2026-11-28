@@ -1,4 +1,4 @@
-# 🎬 Ex.No: 11 – ImageView Animations in Android Studio
+# 🎬 Ex.No: 06 – ImageView Animations in Android Studio
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android">
