@@ -62,9 +62,8 @@ ImageAnimation/
 ### 📄 Source Code
 
 <details>
-<summary>🧩 View XML Layout Code Here👇🏻</summary>
-
-See 
+<summary>🧩 XML Layout Code Here👇🏻</summary>
+  
 ```activity_main.xml
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
@@ -133,9 +132,8 @@ See
 </details>
 
 <details>
-<summary>☕ View Java Program Here👇🏻</summary>
-
-See 
+<summary>☕Java Program Here👇🏻</summary>
+  
 ```MainActivity.java
 package com.example.android_animation;
 
